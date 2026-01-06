@@ -1,0 +1,18 @@
+.font{
+    font-size: 1.25em;
+}
+.image img{
+    width: 300px;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.feedback-form input,textarea,label{
+    /* display:block; */
+    /* margin-bottom: 10px; */
+    font-size: 1.25em;
+}
+.feedback-form input,textarea{
+    margin-bottom: 10px;
+    display: block;
+}
