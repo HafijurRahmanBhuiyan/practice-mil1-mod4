@@ -1,0 +1,109 @@
+header h1{
+    font-size: 3em;
+    font-weight: 550;
+    color: rgba(44, 51, 69);
+}
+.name-label{
+    margin-bottom: 10px;
+}
+.name{
+    display: flex;
+    gap: 20px;
+    
+}
+.small-text{
+    font-weight: 100;
+    color: slategray;
+    font-size: small;
+}
+.age p{
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+.age div label, .age div label input{
+    font-weight: smaller;
+    color: rgb(57, 76, 95);
+    cursor: pointer;
+}
+.email{
+    margin-top: 30px;
+}
+.email-lavel{
+    margin-bottom: 10px;
+}
+.phone{
+    margin-top: 30px;
+}
+.phone-label{
+    margin-bottom: 10px;
+}
+.competition-name{
+    margin-top: 30px;
+}
+.competition-label{
+    margin-bottom: 10px;
+}
+.date{
+    margin-top: 30px;
+}
+.date-label{
+    margin-bottom: 10px;
+}   
+.rating{
+    margin-top: 30px;
+}
+.rating1{
+    display: flex;
+    gap: 20px;
+    /* border: 2px solid black; */
+}
+.rating1 input{
+    display: none;
+}
+.rating1 div label{
+    /* display: flex; */
+    width: 70px;
+    height: 90px;
+    border: 2px solid black;
+    border-radius: 50%;
+    gap: 100px;
+    /* padding-top: 20px; */
+    /* text-align: center; */
+    /* justify-content: center; */
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    font-size:xx-large;
+    font-weight: 100;
+}
+.rating1 div label:hover{
+    background-color: aqua;
+}
+
+.rat-container{
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+.rat-container div label{
+    width: 70px;
+    height: 90px;
+    border: 2px solid black;
+    border-radius: 50%;
+    gap: 100px;
+    /* padding-top: 20px; */
+    /* text-align: center; */
+    /* justify-content: center; */
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    font-size:xx-large;
+    font-weight: 100;
+    
+}
+.rat-container div input{
+    display: none;
+}
+.rat-container div label:hover{
+    background-color: aqua;
+}
